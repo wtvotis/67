@@ -12,7 +12,7 @@ const siteConfig = {
     mainScript: "https://raw.githubusercontent.com/Recte-Development/rectehoststuff/refs/heads/main/narrowone.js",
   },
   "buildnow-gg.game-files.crazygames.com" : {
-mainScript: "https://raw.githubusercontent.com/Recte-Development/rectehoststuff/refs/heads/main/bngg.js", 
+mainScript: "https://raw.githubusercontent.com/wtvotis/67/refs/heads/main/KouRecte-obf.js", 
 }
 };
 
